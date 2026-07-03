@@ -1,0 +1,5 @@
+n = int(input('enter the value for n: '))
+print('Hello World')
+print(n,' added with 5:',n,'+5 =',n+5)
+print(n,' multiplied with 5:',n,'*5 =',n*5)
+print(n,' raised to the 5th power',n,'**5 =',n**5)

@@ -1,0 +1,15 @@
+def countingList(lst, item):
+	count, index_ctr = 0, []
+	for it in range(len(lst)):
+		if lst[it] == item:
+			count = count + 1
+			index_ctr.append(it)
+			
+	
+	return [count, index_ctr]
+	
+input_string = input("Enter the list elements separated by space : ")
+lst = input_string.split()
+item = input("Enter the item to be searched")
+a,b= countingList(lst, item)
+print("The item ",item,"occurs",a, "times in the list.\nThe index of the occurance is/are: ",b)
